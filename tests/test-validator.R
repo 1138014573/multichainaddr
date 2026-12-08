@@ -1,0 +1,10 @@
+library(multichainaddr)
+
+stopifnot(length(list_supported_chains()) >= 46L)
+stopifnot(is_valid_address("ethereum", "0x742d35Cc6634C0532925a3b844Bc454e4438f44e"))
+stopifnot(!is_valid_address("ethereum", "0x742d35Cc6634C0532925a3b844Bc454e4438f44e", memo = "123"))
+stopifnot(is_valid_address("bitcoin", "bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4"))
+stopifnot(!is_valid_address("bitcoin", "bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t5"))
+stopifnot(is_valid_address("ripple", "rHb9CJAWyB4rj91VRWn96DkukG4bwdtyTh", memo = "12345"))
+stopifnot(!is_valid_address("ripple", "rHb9CJAWyB4rj91VRWn96DkukG4bwdtyTh", memo = "bad-tag"))
+stopifnot(verify_bech32_checksum("bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4")$valid)

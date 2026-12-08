@@ -1,0 +1,16 @@
+Package: multichainaddr
+Type: Package
+Title: Deterministic Multi-Chain Cryptocurrency Address and Memo Validator
+Version: 0.1.0
+Authors@R: person("Li", "Yang", email = "indifferentliyang@gmail.com", role = c("aut", "cre"))
+Description: Provides zero-dependency deterministic format validation, Bech32 and
+    Bech32m polymod checksum verification, EVM hex validation, Base58 character and
+    length verification, and memo or destination-tag policy checks across 46
+    blockchain networks. See <https://allswap.io/tools/address-validator> for
+    reference network rules.
+License: MIT + file LICENSE
+URL: https://allswap.io/tools/address-validator
+BugReports: https://github.com/1138014573/multichainaddr/issues
+Encoding: UTF-8
+RoxygenNote: 7.3.2
+NeedsCompilation: no
